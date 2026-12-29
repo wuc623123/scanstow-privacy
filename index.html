@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>掃頁 隱私權政策 / Scanstow Privacy Policy</title>
+<style>
+body{font:16px/1.7 system-ui,sans-serif;max-width:760px;margin:2em auto;padding:0 1em;color:#1d2a30}
+h1{font-size:1.5em}h2{font-size:1.15em;margin-top:1.6em}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd;padding:.4em .6em;text-align:left;vertical-align:top}
+hr{margin:3em 0}.muted{color:#667}
+</style>
+</head>
+<body>
+<!-- 公開版（預定，待發布）：https://wuc623123.github.io/scanstow-privacy/ ；App 內連結 app/src/logic/settings.ts PRIVACY_URL 已指向這個網址。和 資料安全性表單.md 保持一致，改一邊要改另一邊 -->
+<h1>「掃頁」隱私權政策</h1>
+<p class="muted">App：掃頁 Scanstow（Android，套件名 com.hearthforge.scanner）｜開發者：Hearthforge Studio（個人開發者）｜生效日：2026-12-29｜回饋伺服器位置：台灣｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a>｜<a href="#en">English</a></p>
+
+<h2>一句話</h2>
+<p>你掃描的文件、頁面圖、辨識出的文字、簽名、資料夾和標籤全部只存在你的手機上，我們拿不到。App 不需要帳號、沒有雲端同步、沒有廣告，我們自己也沒有放任何分析或追蹤工具。</p>
+<p>會離開手機的資料只有兩種：</p>
+<ul>
+<li><b>送到我們這邊的</b>：你自己在「設定 → 回報問題／建議」按「送出」的那一則回饋（見「你主動送出的回饋」）。</li>
+<li><b>送到 Google 的</b>：App 使用 Google 的掃描與文字辨識元件（ML Kit），它會把技術性的診斷與用量資料傳給 Google；不含你的文件影像或文字（見「Google 的掃描與文字辨識元件」）。</li>
+</ul>
+<p>購買付款由 Google Play 處理，不經過我們。App 不會把資料備份到雲端：換手機或解除安裝前，請先把要留的文件匯出。</p>
+
+<h2>App 在手機上處理哪些資料</h2>
+<table>
+<tr><th>資料</th><th>用途</th><th>存放與保留</th></tr>
+<tr><td>相機畫面與拍下的文件照片</td><td>掃描文件：偵測文件邊緣、裁切校正、套濾鏡</td><td>原圖與處理後的頁面圖存在手機的 App 私有空間，不上傳；直到你刪除文件或解除安裝</td></tr>
+<tr><td>你從相簿或檔案匯入的圖片、PDF</td><td>轉成文件頁面；或把白紙上的簽名照片去背成簽名</td><td>App 只拿到你在系統選擇器裡選的那幾個檔案，複製一份到 App 私有空間；不會讀取相簿裡的其他照片</td></tr>
+<tr><td>辨識出的文字（OCR）</td><td>顯示、複製文字，以及在 App 內搜尋文件</td><td>辨識在手機上進行；結果存在手機的 App 資料庫</td></tr>
+<tr><td>簽名（手寫或匯入）</td><td>放到頁面上</td><td>手機的 App 私有空間</td></tr>
+<tr><td>文件名稱、資料夾、標籤、頁面編修設定、App 設定</td><td>App 功能本身</td><td>手機的 App 資料庫</td></tr>
+<tr><td>是否已購買 Pro、今天已用的免費辨識頁數</td><td>解鎖 Pro 功能、計算每日免費額度</td><td>手機的 App 資料庫；購買狀態向手機上的 Google Play 查詢</td></tr>
+<tr><td>App 鎖／文件鎖的開關</td><td>開啟 App 或上鎖的文件前要求驗證</td><td>App 只存「有沒有上鎖」。驗證由 Android 系統進行，App 拿不到你的指紋、臉部資料或螢幕鎖密碼，只收到「通過／沒通過」</td></tr>
+</table>
+<p>文件鎖是「看之前先驗證」，頁面圖本身存在 App 私有空間，沒有另外加密。匯出 PDF 時設定的密碼只用來加密那一份匯出的 PDF。</p>
+
+<h2>Google 的掃描與文字辨識元件（ML Kit）</h2>
+<p>掃描畫面使用 Google Play 服務提供的 ML Kit 文件掃描器，文字辨識使用隨 App 內建的 ML Kit 文字辨識模型。兩者都在你的手機上處理影像，文件影像與辨識出的文字不會因此傳給我們。</p>
+<p>依 Google 公布的 ML Kit 資料揭露，這些元件會自動把下列技術資料傳給 Google，用於診斷與用量分析：裝置資訊（廠牌、型號、系統版本、可用的硬體加速器）、App 資訊（套件名、版本）、每次安裝各自的識別碼（Google 說明其用意不在辨識特定使用者或實體裝置；經 Google Play 服務提供的功能另含裝置識別碼）、效能指標（例如處理耗時）、功能設定、輸入與輸出的大小、功能版本、事件類型與錯誤碼。Google 列出的項目不含影像或文字內容。這些資料以 HTTPS 加密傳輸，Google 表示不會轉給第三方。資料直接送到 Google，我們收不到，App 內也沒有開關可以停用。詳見：</p>
+<p><a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
+
+<h2>你主動送出的回饋</h2>
+<p>只有在你打開「設定 → 回報問題／建議」、寫好內容並按「送出」時才會傳送，App 不會自動或在背景送任何東西給我們。送出的內容是：</p>
+<ul>
+<li>你寫的文字（最多 1000 字）和類型（問題或建議）；</li>
+<li>你選填的聯絡方式（例如 email，最多 100 字；留了才會回信）；</li>
+<li>App 套件名與版本、Android 版本、手機型號、語系。</li>
+</ul>
+<p>不會附上你的文件、照片、辨識文字、簽名、廣告 ID 或任何裝置識別碼。資料經加密連線（HTTPS）送到我們設在台灣的回饋伺服器，只用來修問題、改進 App 和回覆你。伺服器會用你的 IP 位址計算當天送出的次數以防濫用，這個計數只放在記憶體、每天清空，IP 不會寫進檔案，也不會跟回饋內容存在一起。回饋會保存到我們不再需要它來改進 App 為止，你可以隨時要求刪除。我們不出售、不用於廣告、不提供給第三方。</p>
+
+<h2>匯出與分享</h2>
+<p>只有在你自己選擇時，檔案才會離開 App：</p>
+<ul>
+<li><b>分享</b>：把 PDF 或 JPG 交給你在系統分享選單選的 App（例如郵件、通訊軟體），之後由那個 App 依它自己的政策處理。</li>
+<li><b>存到資料夾</b>：寫進你在系統選擇器選的位置；如果你選的是雲端硬碟，檔案就會到那個雲端服務。</li>
+<li><b>存到相簿</b>：JPG 寫進手機的「Pictures／掃頁」相簿，其他有相片權限的 App 看得到。</li>
+<li><b>複製文字</b>：辨識文字放進系統剪貼簿。</li>
+</ul>
+<p>這些匯出的副本不在 App 的管理範圍內，在 App 裡刪除文件或解除安裝不會刪掉它們。</p>
+
+<h2>換手機與重灌</h2>
+<p>App 已關閉 Android 系統的自動備份，文件不會備份到你的 Google 帳戶，也不會跟著系統的換機轉移過去。換手機、重設手機或解除安裝前，請先用「匯出」把要留的文件存成 PDF 或 JPG 到你選的位置。</p>
+
+<h2>權限</h2>
+<ul>
+<li><b>相機</b>：只用來拍攝你要掃描的文件，只在你開啟掃描畫面時使用。不錄影、不錄音（App 沒有麥克風權限）。</li>
+<li><b>生物辨識（指紋／臉部）</b>：你開啟 App 鎖或文件鎖後，用系統的驗證畫面解鎖；也可以用螢幕鎖的 PIN、圖形或密碼。</li>
+<li><b>震動</b>：操作時的觸覺回饋。</li>
+<li><b>網路</b>：用來送出你的回饋、透過 Google Play 處理購買，以及上面說的 Google 元件診斷資料。掃描、辨識、編修、匯出都可以離線使用。</li>
+</ul>
+<p>App 沒有要求相簿、檔案、位置、聯絡人或麥克風權限。相機權限可以拒絕（仍可從相簿或檔案匯入），之後也能在系統設定關閉。</p>
+
+<h2>付費</h2>
+<p>Pro 是透過 Google Play 購買的一次性買斷商品。付款由 Google Play 處理，本 App 和我們都拿不到你的姓名、付款方式或卡號；App 只在手機上記住「是否已購買」。我們沒有自己的帳號系統或付款伺服器。Google 怎麼處理購買資料，見 Google 隱私權政策。</p>
+
+<h2>第三方與分享</h2>
+<p>我們不出售、不分享你的資料。App 沒有廣告 SDK，我們也沒有加入任何分析或當機回報服務。唯一有關的第三方是 Google：ML Kit 掃描與文字辨識元件（會把上面列的技術資料傳給 Google）、Google Play 付款，依 Google 的隱私權政策處理。</p>
+
+<h2>兒童</h2>
+<p>本 App 不以兒童為對象，也不會刻意收集兒童資料。</p>
+
+<h2>刪除資料</h2>
+<ul>
+<li><b>手機上的資料</b>：在 App 內刪除文件後，文件會先放在「最近刪除」，可以還原；你可以在那裡立刻永久刪除或清空，否則滿 30 天後在下次開啟 App 時自動永久刪除。到系統「設定 → 應用程式 → 掃頁 → 儲存空間 → 清除資料」或解除安裝 App，就會刪除 App 裡的全部資料，而且無法復原（App 沒有雲端副本）；要留的文件請先匯出。</li>
+<li><b>你匯出或分享出去的副本</b>：在你存放的位置（相簿、資料夾、雲端硬碟、收件的 App）自行刪除。</li>
+<li><b>你送出的回饋</b>：寫信到 <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a>，附上大約送出時間或內容，我們找到後刪除並回覆你。</li>
+</ul>
+<p>我們的伺服器上除了你送出的回饋以外，沒有任何你的資料。</p>
+
+<h2>政策變更</h2>
+<p>政策若有變更，會更新本頁並修改生效日。</p>
+
+<hr>
+
+<h1 lang="en" id="en">Scanstow — Privacy Policy</h1>
+<div lang="en">
+<p class="muted">App: Scanstow (Android, package com.hearthforge.scanner) | Developer: Hearthforge Studio (individual developer) | Effective date: 2026-12-29 | Feedback server location: Taiwan | Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
+
+<h2>In short</h2>
+<p>Your scanned documents, page images, recognised text, signatures, folders and tags stay on your phone; we cannot access them. The app needs no account, has no cloud sync and no ads, and we have not added any analytics or tracking tools of our own.</p>
+<p>Only two kinds of data ever leave your phone:</p>
+<ul>
+<li><b>Sent to us</b>: a report or suggestion that you write and send yourself from Settings → Report a problem / suggestion (see "Feedback you send").</li>
+<li><b>Sent to Google</b>: the app uses Google's scanning and text-recognition components (ML Kit), which send technical diagnostics and usage data to Google. This does not include your document images or text (see "Google's scanning and text-recognition components").</li>
+</ul>
+<p>Purchase payments are handled by Google Play and never pass through us. The app does not copy your data to any cloud: before you switch phones or uninstall, export the documents you want to keep.</p>
+
+<h2>Data processed on your device</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>Storage and retention</th></tr>
+<tr><td>Camera preview and the document photos you take</td><td>Scanning: edge detection, cropping, perspective correction and filters</td><td>Original and processed page images are kept in the app's private storage on your phone and are never uploaded; kept until you delete the document or uninstall</td></tr>
+<tr><td>Images and PDFs you import from your gallery or files</td><td>Turned into document pages, or a photographed signature is cut out and saved as a signature</td><td>The app only receives the files you pick in the system picker and copies them into its private storage. It does not read the rest of your gallery</td></tr>
+<tr><td>Recognised text (OCR)</td><td>Showing and copying text, and searching your documents in the app</td><td>Recognition runs on your phone; results are stored in the local app database</td></tr>
+<tr><td>Signatures (drawn or imported)</td><td>Placing them on pages</td><td>App-private storage on your phone</td></tr>
+<tr><td>Document names, folders, tags, page edit settings, app settings</td><td>App features</td><td>Local app database</td></tr>
+<tr><td>Whether you have bought Pro, and today's used free recognition pages</td><td>Unlocking Pro features and counting the daily free allowance</td><td>Local app database; purchase status is checked with Google Play on your phone</td></tr>
+<tr><td>App lock / document lock switches</td><td>Asking for verification before the app or a locked document opens</td><td>The app only stores whether a lock is on. Verification is done by Android; the app never receives your fingerprint, face data or screen-lock credential, only a pass / fail result</td></tr>
+</table>
+<p>Document lock means "verify before viewing"; the page images sit in app-private storage and are not separately encrypted. A password you set when exporting a PDF is used only to encrypt that exported PDF.</p>
+
+<h2>Google's scanning and text-recognition components (ML Kit)</h2>
+<p>The scan screen uses the ML Kit document scanner provided through Google Play services, and text recognition uses an ML Kit text-recognition model bundled with the app. Both process images on your phone; your document images and recognised text are not sent to us by them.</p>
+<p>According to Google's ML Kit data disclosure, these components automatically send the following technical data to Google for diagnostics and usage analytics: device information (manufacturer, model, OS version, available hardware accelerators), application information (package name, version), per-installation identifiers (which Google states are not intended to uniquely identify a user or physical device; features delivered through Google Play services also include a device identifier), performance metrics (such as latency), API configuration, input and output size, feature version, event type and error codes. The items Google lists do not include image or text content. The data is encrypted in transit using HTTPS, and Google states it does not transfer it to third parties. It goes directly to Google; we do not receive it, and there is no switch in the app to turn it off. See:</p>
+<p><a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
+
+<h2>Feedback you send</h2>
+<p>Feedback is sent only when you open Settings → Report a problem / suggestion, write something and tap Send. The app never sends anything to us automatically or in the background. What is sent:</p>
+<ul>
+<li>the text you wrote (up to 1000 characters) and its type (problem or suggestion);</li>
+<li>the optional contact you entered (for example an email, up to 100 characters; we reply only if you leave one);</li>
+<li>app package name and version, Android version, phone model and language.</li>
+</ul>
+<p>No documents, photos, recognised text, signatures, advertising ID or device identifiers are attached. The data is sent over an encrypted connection (HTTPS) to our feedback server in Taiwan and is used only to fix problems, improve the app and reply to you. The server uses your IP address to count submissions per day to prevent abuse; that counter lives in memory only and is cleared daily. The IP address is not written to disk and is not stored with your feedback. Feedback is kept until we no longer need it to improve the app, and you can ask us to delete it at any time. It is never sold, used for advertising or given to third parties.</p>
+
+<h2>Export and sharing</h2>
+<p>Files leave the app only when you choose to send them somewhere:</p>
+<ul>
+<li><b>Share</b>: the PDF or JPG is handed to the app you pick in the system share sheet (for example email or a messaging app), which then handles it under its own policy.</li>
+<li><b>Save to folder</b>: the file is written to the location you pick in the system picker; if you pick a cloud drive, it goes to that cloud service.</li>
+<li><b>Save to gallery</b>: JPGs are written to the "Scanstow" album (under Pictures) on your phone, where other apps with photo access can see them.</li>
+<li><b>Copy text</b>: recognised text is placed on the system clipboard.</li>
+</ul>
+<p>These exported copies are outside the app's control. Deleting a document in the app or uninstalling the app does not delete them.</p>
+
+<h2>Switching phones and reinstalling</h2>
+<p>The app has Android's automatic backup turned off, so your documents are not backed up to your Google account and are not carried over by the system's device transfer. Before you switch phones, reset your phone or uninstall, use Export to save the documents you want to keep as PDF or JPG to a location you choose.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><b>Camera</b>: used only to photograph the documents you scan, and only while the scan screen is open. No video or audio is recorded (the app has no microphone permission).</li>
+<li><b>Biometrics (fingerprint / face)</b>: after you turn on app lock or document lock, the system verification screen is used to unlock; you can also use your screen-lock PIN, pattern or password.</li>
+<li><b>Vibration</b>: haptic feedback.</li>
+<li><b>Internet</b>: used to send your feedback, for purchases through Google Play, and for the Google component diagnostics described above. Scanning, recognition, editing and export all work offline.</li>
+</ul>
+<p>The app does not request gallery, file, location, contacts or microphone permissions. You can decline the camera permission (you can still import from your gallery or files) and turn it off later in system settings.</p>
+
+<h2>Payments</h2>
+<p>Pro is a one-time purchase bought through Google Play. Payments are processed by Google Play; neither the app nor we receive your name, payment method or card number. The app only remembers on your phone whether you have bought it. We run no account system and no payment server. See Google's Privacy Policy for how Google handles purchase data.</p>
+
+<h2>Third parties and sharing</h2>
+<p>We do not sell or share your data. The app contains no advertising SDK, and we have not added any analytics or crash-reporting service. The only third party involved is Google: the ML Kit scanning and text-recognition components (which send the technical data listed above to Google) and Google Play payments, governed by Google's Privacy Policy.</p>
+
+<h2>Children</h2>
+<p>This app is not directed at children and does not knowingly collect children's data.</p>
+
+<h2>Deleting your data</h2>
+<ul>
+<li><b>Data on your phone</b>: a document you delete in the app first moves to "Recently deleted", where you can restore it, delete it permanently right away, or empty the list; otherwise it is permanently deleted automatically the next time the app is opened after 30 days. Clearing the app's data in system settings (Settings → Apps → 掃頁 (Scanstow) → Storage → Clear data) or uninstalling the app removes everything stored in the app, and it cannot be recovered (the app keeps no cloud copy); export what you want to keep first.</li>
+<li><b>Copies you exported or shared</b>: delete them where you put them (gallery, folder, cloud drive, the receiving app).</li>
+<li><b>Feedback you sent</b>: email <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a> with roughly when you sent it or what it said; we will find it, delete it and reply to you.</li>
+</ul>
+<p>Apart from feedback you sent, our servers hold none of your data.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, this page and its effective date will be updated.</p>
+</div>
+</body>
+</html>
