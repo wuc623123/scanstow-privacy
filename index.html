@@ -14,14 +14,14 @@ hr{margin:3em 0}.muted{color:#667}
 <body>
 <!-- 公開版（預定，待發布）：https://wuc623123.github.io/scanstow-privacy/ ；App 內連結 app/src/logic/settings.ts PRIVACY_URL 已指向這個網址。和 資料安全性表單.md 保持一致，改一邊要改另一邊 -->
 <h1>「掃頁」隱私權政策</h1>
-<p class="muted">App：掃頁 Scanstow（Android，套件名 com.hearthforge.scanner）｜開發者：Hearthforge Studio（個人開發者）｜生效日：2026-12-29｜回饋伺服器位置：台灣｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a>｜<a href="#en">English</a></p>
+<p class="muted">App：掃頁 Scanstow（Android，套件名 com.hearthforge.scanner）｜開發者：Hearthforge Studio（個人開發者）｜生效日：2026-12-30｜回饋伺服器位置：台灣｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a>｜<a href="#en">English</a></p>
 
 <h2>一句話</h2>
-<p>你掃描的文件、頁面圖、辨識出的文字、簽名、資料夾和標籤全部只存在你的手機上，我們拿不到。App 不需要帳號、沒有雲端同步、沒有廣告，我們自己也沒有放任何分析或追蹤工具。</p>
+<p>你掃描的文件、頁面圖、辨識出的文字、簽名、資料夾和標籤全部只存在你的手機上，我們拿不到。App 不需要帳號、沒有雲端同步，我們自己也沒有放任何分析或追蹤工具。免費版有少量廣告（由 Google AdMob 提供，見下方「廣告（免費版）」），廣告系統拿不到你的文件內容。</p>
 <p>會離開手機的資料只有兩種：</p>
 <ul>
 <li><b>送到我們這邊的</b>：你自己在「設定 → 回報問題／建議」按「送出」的那一則回饋（見「你主動送出的回饋」）。</li>
-<li><b>送到 Google 的</b>：App 使用 Google 的掃描與文字辨識元件（ML Kit），它會把技術性的診斷與用量資料傳給 Google；不含你的文件影像或文字（見「Google 的掃描與文字辨識元件」）。</li>
+<li><b>送到 Google 的</b>：App 使用 Google 的掃描與文字辨識元件（ML Kit），它會把技術性的診斷與用量資料傳給 Google；不含你的文件影像或文字（見「Google 的掃描與文字辨識元件」）。免費版顯示廣告時，Google 廣告 SDK 會把廣告 ID、IP 等資料傳給 Google（見「廣告（免費版）」），一樣不含文件內容。</li>
 </ul>
 <p>購買付款由 Google Play 處理，不經過我們。App 不會把資料備份到雲端：換手機或解除安裝前，請先把要留的文件匯出。</p>
 
@@ -70,15 +70,20 @@ hr{margin:3em 0}.muted{color:#667}
 <li><b>相機</b>：只用來拍攝你要掃描的文件，只在你開啟掃描畫面時使用。不錄影、不錄音（App 沒有麥克風權限）。</li>
 <li><b>生物辨識（指紋／臉部）</b>：你開啟 App 鎖或文件鎖後，用系統的驗證畫面解鎖；也可以用螢幕鎖的 PIN、圖形或密碼。</li>
 <li><b>震動</b>：操作時的觸覺回饋。</li>
-<li><b>網路</b>：用來送出你的回饋、透過 Google Play 處理購買，以及上面說的 Google 元件診斷資料。掃描、辨識、編修、匯出都可以離線使用。</li>
+<li><b>網路</b>：用來送出你的回饋、透過 Google Play 處理購買、載入免費版的廣告，以及上面說的 Google 元件診斷資料。掃描、辨識、編修、匯出都可以離線使用。</li>
 </ul>
-<p>App 沒有要求相簿、檔案、位置、聯絡人或麥克風權限。相機權限可以拒絕（仍可從相簿或檔案匯入），之後也能在系統設定關閉。</p>
+<p><b>廣告 ID</b>（<code>AD_ID</code>）：Google 廣告 SDK 用來投放與衡量免費版的廣告，可在系統設定重設或刪除（見「廣告（免費版）」）。App 沒有要求相簿、檔案、位置、聯絡人或麥克風權限。相機權限可以拒絕（仍可從相簿或檔案匯入），之後也能在系統設定關閉。</p>
+
+<h2>廣告（免費版）</h2>
+<p>免費版會在文件列表第 5 份文件後面顯示一格標示「廣告」的原生廣告，由 Google AdMob（Google Mobile Ads SDK）提供；你也可以自己按「看一則廣告」換 24 小時的進階功能。相機、裁切、編修、匯出、分享畫面不放廣告，也沒有開 App 廣告、全螢幕或彈出式廣告。安裝後頭 3 天不顯示那一格；購買 Pro 或「去除廣告」後不再顯示，App 也不再向 AdMob 請求那一格廣告（只買去除廣告的人，除非自己按「看一則廣告」，不會再看到任何廣告）。</p>
+<p>顯示廣告時，Google 的 SDK 會直接從你的手機收集並傳給 Google：廣告 ID（Android 的廣告識別碼）等裝置識別碼、IP 位址（用來推估大概位置，例如城市層級）、你和廣告的互動（看到、點擊）、App 的診斷與效能資料（例如當機紀錄、啟動時間）。Google 用這些資料投放與衡量廣告、防止詐欺與濫用，也可能依你的設定用來顯示個人化廣告。這些資料不經過我們，我們拿不到，也不會把你的文件、頁面圖或辨識文字交給廣告系統。Google 怎麼使用這些資料，見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站與應用程式的資料</a>與 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p>
+<p>你可以這樣控制：在手機「設定 → Google → 廣告」（或「設定 → 隱私權 → 廣告」）重設或刪除廣告 ID，刪除後就不會收到個人化廣告；歐洲經濟區、英國與瑞士的使用者第一次要顯示廣告前會看到同意表單，之後可在 App「設定 → 隱私選項」隨時更改；或者購買 Pro／「去除廣告」，不再顯示廣告。</p>
 
 <h2>付費</h2>
-<p>Pro 是透過 Google Play 購買的一次性買斷商品。付款由 Google Play 處理，本 App 和我們都拿不到你的姓名、付款方式或卡號；App 只在手機上記住「是否已購買」。我們沒有自己的帳號系統或付款伺服器。Google 怎麼處理購買資料，見 Google 隱私權政策。</p>
+<p>Pro 與「去除廣告」都是透過 Google Play 購買的一次性買斷商品。付款由 Google Play 處理，本 App 和我們都拿不到你的姓名、付款方式或卡號；App 只在手機上記住「是否已購買」。我們沒有自己的帳號系統或付款伺服器。Google 怎麼處理購買資料，見 Google 隱私權政策。</p>
 
 <h2>第三方與分享</h2>
-<p>我們不出售、不分享你的資料。App 沒有廣告 SDK，我們也沒有加入任何分析或當機回報服務。唯一有關的第三方是 Google：ML Kit 掃描與文字辨識元件（會把上面列的技術資料傳給 Google）、Google Play 付款，依 Google 的隱私權政策處理。</p>
+<p>我們不出售、不分享你的資料。我們沒有加入任何分析或當機回報服務。唯一有關的第三方是 Google：ML Kit 掃描與文字辨識元件（會把上面列的技術資料傳給 Google）、Google AdMob 廣告（免費版，見上方「廣告（免費版）」）、Google Play 付款，依 Google 的隱私權政策處理。</p>
 
 <h2>兒童</h2>
 <p>本 App 不以兒童為對象，也不會刻意收集兒童資料。</p>
@@ -98,14 +103,14 @@ hr{margin:3em 0}.muted{color:#667}
 
 <h1 lang="en" id="en">Scanstow — Privacy Policy</h1>
 <div lang="en">
-<p class="muted">App: Scanstow (Android, package com.hearthforge.scanner) | Developer: Hearthforge Studio (individual developer) | Effective date: 2026-12-29 | Feedback server location: Taiwan | Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
+<p class="muted">App: Scanstow (Android, package com.hearthforge.scanner) | Developer: Hearthforge Studio (individual developer) | Effective date: 2026-12-30 | Feedback server location: Taiwan | Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
 
 <h2>In short</h2>
-<p>Your scanned documents, page images, recognised text, signatures, folders and tags stay on your phone; we cannot access them. The app needs no account, has no cloud sync and no ads, and we have not added any analytics or tracking tools of our own.</p>
+<p>Your scanned documents, page images, recognised text, signatures, folders and tags stay on your phone; we cannot access them. The app needs no account and has no cloud sync, and we have not added any analytics or tracking tools of our own. The free version shows a few ads served by Google AdMob (see “Ads (free version)” below); the ad system never gets your document content.</p>
 <p>Only two kinds of data ever leave your phone:</p>
 <ul>
 <li><b>Sent to us</b>: a report or suggestion that you write and send yourself from Settings → Report a problem / suggestion (see "Feedback you send").</li>
-<li><b>Sent to Google</b>: the app uses Google's scanning and text-recognition components (ML Kit), which send technical diagnostics and usage data to Google. This does not include your document images or text (see "Google's scanning and text-recognition components").</li>
+<li><b>Sent to Google</b>: the app uses Google's scanning and text-recognition components (ML Kit), which send technical diagnostics and usage data to Google. This does not include your document images or text (see "Google's scanning and text-recognition components"). When the free version shows ads, the Google ads SDK sends data such as the advertising ID and IP address to Google (see “Ads (free version)”), again without any document content.</li>
 </ul>
 <p>Purchase payments are handled by Google Play and never pass through us. The app does not copy your data to any cloud: before you switch phones or uninstall, export the documents you want to keep.</p>
 
@@ -154,15 +159,20 @@ hr{margin:3em 0}.muted{color:#667}
 <li><b>Camera</b>: used only to photograph the documents you scan, and only while the scan screen is open. No video or audio is recorded (the app has no microphone permission).</li>
 <li><b>Biometrics (fingerprint / face)</b>: after you turn on app lock or document lock, the system verification screen is used to unlock; you can also use your screen-lock PIN, pattern or password.</li>
 <li><b>Vibration</b>: haptic feedback.</li>
-<li><b>Internet</b>: used to send your feedback, for purchases through Google Play, and for the Google component diagnostics described above. Scanning, recognition, editing and export all work offline.</li>
+<li><b>Internet</b>: used to send your feedback, for purchases through Google Play, to load ads in the free version, and for the Google component diagnostics described above. Scanning, recognition, editing and export all work offline.</li>
 </ul>
-<p>The app does not request gallery, file, location, contacts or microphone permissions. You can decline the camera permission (you can still import from your gallery or files) and turn it off later in system settings.</p>
+<p><b>Advertising ID</b> (<code>AD_ID</code>): used by the Google ads SDK to serve and measure ads in the free version; you can reset or delete it in system settings (see “Ads (free version)”). The app does not request gallery, file, location, contacts or microphone permissions. You can decline the camera permission (you can still import from your gallery or files) and turn it off later in system settings.</p>
+
+<h2>Ads (free version)</h2>
+<p>The free version shows one native ad, labeled “Ad”, after the fifth document in your document list. Ads are served by Google AdMob (the Google Mobile Ads SDK). You can also choose to tap “Watch an ad” to use Pro features for 24 hours. There are no ads on the camera, crop, edit, export or share screens, and no app-open, full-screen or pop-up ads. The ad card is not shown for the first 3 days after install. If you buy Pro or “Remove ads”, it is no longer shown and the app no longer requests it from AdMob (if you bought only “Remove ads”, you will not see any ad unless you tap “Watch an ad” yourself).</p>
+<p>When ads are shown, Google's SDK collects the following directly from your phone and sends it to Google: device identifiers such as the advertising ID, your IP address (used to estimate your approximate location, such as city level), your interactions with ads (views and taps), and app diagnostics and performance data (such as crash logs and launch time). Google uses this data to serve and measure ads and to prevent fraud and abuse, and, depending on your settings, to show personalized ads. This data does not pass through us and we cannot see it. We never give your documents, page images or recognized text to the ad system. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>Your choices: reset or delete your advertising ID in your phone's Settings → Google → Ads (or Settings → Privacy → Ads); once deleted, you will not get personalized ads. Users in the European Economic Area, the United Kingdom and Switzerland see a consent form before the first ad and can change their choice at any time in the app under Settings → Privacy options. Or buy Pro or “Remove ads” to stop seeing ads.</p>
 
 <h2>Payments</h2>
-<p>Pro is a one-time purchase bought through Google Play. Payments are processed by Google Play; neither the app nor we receive your name, payment method or card number. The app only remembers on your phone whether you have bought it. We run no account system and no payment server. See Google's Privacy Policy for how Google handles purchase data.</p>
+<p>Pro and “Remove ads” are one-time purchases bought through Google Play. Payments are processed by Google Play; neither the app nor we receive your name, payment method or card number. The app only remembers on your phone whether you have bought it. We run no account system and no payment server. See Google's Privacy Policy for how Google handles purchase data.</p>
 
 <h2>Third parties and sharing</h2>
-<p>We do not sell or share your data. The app contains no advertising SDK, and we have not added any analytics or crash-reporting service. The only third party involved is Google: the ML Kit scanning and text-recognition components (which send the technical data listed above to Google) and Google Play payments, governed by Google's Privacy Policy.</p>
+<p>We do not sell or share your data. We have not added any analytics or crash-reporting service. The only third party involved is Google: the ML Kit scanning and text-recognition components (which send the technical data listed above to Google), Google AdMob ads (free version; see “Ads (free version)” above) and Google Play payments, governed by Google's Privacy Policy.</p>
 
 <h2>Children</h2>
 <p>This app is not directed at children and does not knowingly collect children's data.</p>
