@@ -72,7 +72,7 @@ hr{margin:3em 0}.muted{color:#667}
 <li><b>震動</b>：操作時的觸覺回饋。</li>
 <li><b>網路</b>：用來送出你的回饋、透過 Google Play 處理購買、載入免費版的廣告，以及上面說的 Google 元件診斷資料。掃描、辨識、編修、匯出都可以離線使用。</li>
 </ul>
-<p><b>廣告 ID</b>（<code>AD_ID</code>）：Google 廣告 SDK 用來投放與衡量免費版的廣告，可在系統設定重設或刪除（見「廣告（免費版）」）。App 沒有要求相簿、檔案、位置、聯絡人或麥克風權限。相機權限可以拒絕（仍可從相簿或檔案匯入），之後也能在系統設定關閉。</p>
+<p><b>廣告 ID</b>（<code>AD_ID</code>）：Google 廣告 SDK 用來投放與衡量免費版的廣告，可在系統設定重設或刪除（見「廣告（免費版）」）。App 沒有要求相簿、檔案、位置、聯絡人或麥克風權限；只有在 Android 10 以下的手機把 JPG 存進相簿時，會詢問儲存空間的寫入權限。相機權限可以拒絕（仍可從相簿或檔案匯入），之後也能在系統設定關閉。</p>
 
 <h2>廣告（免費版）</h2>
 <p>免費版會在文件列表第 5 份文件後面顯示一格標示「廣告」的原生廣告，由 Google AdMob（Google Mobile Ads SDK）提供；你也可以自己按「看一則廣告」換 24 小時的進階功能。相機、裁切、編修、匯出、分享畫面不放廣告，也沒有開 App 廣告、全螢幕或彈出式廣告。安裝後頭 3 天不顯示那一格；購買 Pro 或「去除廣告」後不再顯示，App 也不再向 AdMob 請求那一格廣告（只買去除廣告的人，除非自己按「看一則廣告」，不會再看到任何廣告）。</p>
@@ -161,7 +161,7 @@ hr{margin:3em 0}.muted{color:#667}
 <li><b>Vibration</b>: haptic feedback.</li>
 <li><b>Internet</b>: used to send your feedback, for purchases through Google Play, to load ads in the free version, and for the Google component diagnostics described above. Scanning, recognition, editing and export all work offline.</li>
 </ul>
-<p><b>Advertising ID</b> (<code>AD_ID</code>): used by the Google ads SDK to serve and measure ads in the free version; you can reset or delete it in system settings (see “Ads (free version)”). The app does not request gallery, file, location, contacts or microphone permissions. You can decline the camera permission (you can still import from your gallery or files) and turn it off later in system settings.</p>
+<p><b>Advertising ID</b> (<code>AD_ID</code>): used by the Google ads SDK to serve and measure ads in the free version; you can reset or delete it in system settings (see “Ads (free version)”). The app does not request gallery, file, location, contacts or microphone permissions; only on Android 10 or older, saving JPGs to your gallery asks for storage write access. You can decline the camera permission (you can still import from your gallery or files) and turn it off later in system settings.</p>
 
 <h2>Ads (free version)</h2>
 <p>The free version shows one native ad, labeled “Ad”, after the fifth document in your document list. Ads are served by Google AdMob (the Google Mobile Ads SDK). You can also choose to tap “Watch an ad” to use Pro features for 24 hours. There are no ads on the camera, crop, edit, export or share screens, and no app-open, full-screen or pop-up ads. The ad card is not shown for the first 3 days after install. If you buy Pro or “Remove ads”, it is no longer shown and the app no longer requests it from AdMob (if you bought only “Remove ads”, you will not see any ad unless you tap “Watch an ad” yourself).</p>
